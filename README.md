@@ -40,6 +40,7 @@
 - [Arc](https://arc.net/) - A browser having built-in command palette
 - [Obsidian](https://obsidian.md) - <kbd>Ctrl / Cmd</kbd> + <kbd>p</kbd>
 - [Brows](https://brows.app) - <kbd>Ctrl</kbd> + <kbd>l</kbd>
+- [Terndesk](https://terndesk.com) - <kbd>Ctrl / Cmd</kbd> + <kbd>k</kbd> ([Docs](https://terndesk.com/help/shortcuts))
 
 ## Command palette for OS
 
