@@ -61,6 +61,7 @@
 - [cmdk](https://github.com/pacocoursey/cmdk) - Fast, composable, unstyled command menu for React.
 - [react-cmdk](https://github.com/albingroen/react-cmdk) – A fast, accessible, and pretty command palette for React.
 - [command-pal](https://github.com/benwinding/command-pal) - The hackable command palette for the web, inspired by Visual Studio Code.
+- [seek-command-palette](https://github.com/HubbaishRana/seek-command-palette) - Animated ⌘K command palette with fuzzy search that highlights the letters each result matched, plus autocomplete and filter components. React, Next.js, Vue 3 and plain HTML, zero dependencies.
 
 ## Command palette for terminal
 
